@@ -1,0 +1,14 @@
+Proyecto 5: noSQL
+Este proyecto es una continuación del proyecto de Movies.
+
+El objetivo de este proyecto es completar un CRUD completo y crear una colección en base de datos que contenga la información de los cines que van a emitir las películas. Para ello se debe:
+
+1 Crear un directorio de rutas y mover las rutas ya creadas a movie.routes.js
+2 Crear un método post de Movies para crear una nueva película.
+3 Crear un método put de Movies para modificar una película.
+4 Crear un método delete de Movies para eliminar una película.
+5 Controlar los errores.
+
+Añadir al repositorio una imagen con las pruebas de Postman o Insomnia realizando las llamadas correctamente, incluidas las del arranque del proyecto.
+Si necesitáis practicar más se valorará la creación de una API REST nueva con datos originales sin seguir el ejemplo Movies, pero con endpoints similares.
+Una vez terminado tendréis que enviar el proyecto a antonio.rosales@thepower.education con el asunto Proyecto 5: noSQL - Vuestro nombre y en el cuerpo del correo el link de un repositorio de GitHub.
